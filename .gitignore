@@ -1,0 +1,12 @@
+backend/.venv/
+backend/.deps/
+ml_runtime_test/
+frontend/node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+.env
+.env.local
+.idea
+.venv
